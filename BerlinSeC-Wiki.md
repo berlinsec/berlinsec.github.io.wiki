@@ -1,4 +1,4 @@
-# BerlinSec Wiki
+# BerlinSeC Wiki
 ## Submitting a talk
 You can submit your talk proposal in the open as a [pull request against our talk metadata file](https://github.com/berlinsec/berlinsec.github.io/edit/master/talks.json).
 When posting your pull request , please include the following details:
